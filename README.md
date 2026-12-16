@@ -1,18 +1,19 @@
-# DPMA_IRIS – prototyp linek 6 a 7
+# DPMA_IRIS – opravený balíček
 
-## Spuštění
-Spusť přes lokální HTTP server (např. VS Code Live Server) nebo GitHub Pages.
+## Důležité: jak nahrát na GitHub Pages
+1. Rozbal ZIP.
+2. Otevři repozitář `DPMA_IRIS` na GitHubu.
+3. Nahraj **obsah složky** z rozbaleného ZIP přímo do kořenové složky repozitáře.
+4. Zachovej složky `assets/` a `data/` včetně všech souborů.
+5. Pokud GitHub nabídne nahrazení existujících souborů, potvrď ho.
+6. Počkej na dokončení GitHub Pages a stránku obnov.
 
-## Mapový podklad
-- `assets/map.webp` je složený z uživatelem dodaných map: barevné trasy z `Mapa_IRIS 6,7.webp` a názvy/červené body zastávek z `Mapa_IRIS_zastavky(1).webp`.
-- `assets/routes-reference.webp` a `assets/stops-reference.webp` uchovávají původní dodané podklady.
-- Klikací zastávky jsou umístěny podle středů červených bodů z mapy 2048 × 1245 px.
+V kořeni repozitáře musí být `index.html`, `style.css`, `script.js` a vedle nich složky `assets/` a `data/`. Nenahrávej pouze samotný `index.html` – bez JSON souborů se zobrazí chyba `Unexpected token '<'` a bez mapového obrázku rozbitý obrázek.
 
-## Data
-- `data/lines.json` – trasy, barvy a jízdní doby
-- `data/stops.json` – názvy, obsluhující linky a polohy zastávek
-- `data/timetables.json` – pracovní dny a víkendy
-- `data/vehicle_blocks.json` – přidělení spojů vozidlům
+## Obsah
+- `assets/map.webp` – spojená mapa s trasami 6 a 7 a názvy zastávek.
+- `assets/routes-reference.webp` a `assets/stops-reference.webp` – původní mapové podklady.
+- `data/lines.json`, `stops.json`, `timetables.json`, `vehicle_blocks.json` – datové soubory.
+- `index.html`, `style.css`, `script.js` – webová aplikace.
 
-## Omezení prototypu
-Poloha vozidel zatím není vykreslována jako živá animace. Oběhy je třeba před ostrým použitím ověřit úplnou simulací všech návazností, zejména při změnách intervalů.
+Všechny JSON soubory byly před zabalením ověřeny jako syntakticky platné.
