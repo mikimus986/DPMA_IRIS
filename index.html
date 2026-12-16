@@ -1,57 +1,6 @@
-<!doctype html>
-<html lang="cs">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111820">
-  <title>Z-BUS | Odjezdy</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="topbar">
-    <div class="brand"><div class="brand-mark">Z</div><div><strong>Z-BUS</strong><span>INFORMAČNÍ SYSTÉM</span></div></div>
-    <div class="live"><i></i> ONLINE <span id="clock">--:--:--</span></div>
-  </header>
-
-  <main class="page">
-    <section class="intro">
-      <div>
-        <p class="eyebrow">MĚSTSKÁ DOPRAVA</p>
-        <h1>Odjezdy</h1>
-        <p class="sub">Přehled spojů ze všech zastávek</p>
-      </div>
-      <div class="service"><span>PROVOZ LINEK</span><strong>08:00–19:00</strong></div>
-    </section>
-
-    <section class="selector panel">
-      <label for="stopSelect">Vyberte zastávku</label>
-      <div class="select-wrap"><select id="stopSelect"><option value="">Načítání zastávek…</option></select><span>⌄</span></div>
-      <div class="filters" role="group" aria-label="Typ dopravy">
-        <button class="filter active" data-filter="Vše">Vše</button>
-        <button class="filter" data-filter="Trolejbus">Trolejbusy</button>
-        <button class="filter" data-filter="Autobus">Autobusy</button>
-      </div>
-    </section>
-
-    <section class="departures panel">
-      <div class="section-head">
-        <div><p class="eyebrow">ODJEZDNÍ TABULE</p><h2 id="selectedStop">Vyberte zastávku</h2></div>
-        <span class="updated" id="updated">Aktualizace průběžně</span>
-      </div>
-      <div class="table-head"><span>LINKA</span><span>SMĚR</span><span>ODJEZD</span><span>ZA</span></div>
-      <div id="departureList" class="departure-list">
-        <div class="empty">Načítám jízdní řády…</div>
-      </div>
-      <div id="emptyState" class="empty hidden">Z této zastávky nejsou pro zvolený typ dopravy žádné spoje.</div>
-    </section>
-
-    <section class="legend">
-      <span><i class="dot trolley"></i> Trolejbus</span>
-      <span><i class="dot bus"></i> Autobus</span>
-      <span>Časy jsou vypočítány z jízdních dob mezi zastávkami.</span>
-    </section>
-    <footer>Údaje jízdního řádu jsou spravovány v souboru <code>departures.json</code>.</footer>
-  </main>
-  <script src="script.js"></script>
-</body>
-</html>
+<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DPMA_IRIS</title><link rel="stylesheet" href="style.css"></head><body><header><div><h1>DPMA_IRIS</h1><p>Městská doprava Ana · zkušební provoz</p></div><div id="clock">--:--:--</div></header><main><nav><button data-view="map" class="active">Mapa</button><button data-view="timetable">Jízdní řád</button><button data-view="vehicles">Vozidla</button></nav><section id="mapView" class="view"><div class="toolbar"><label>Den provozu <select id="day"><option value="workingDays">Pracovní den</option><option value="weekends">Víkend</option></select></label><label>Simulační čas <input id="simTime" type="time" value="06:00"></label><button id="nowBtn">Aktuální čas</button></div><div class="mapwrap" id="mapCanvas">
+<img src="assets/map.webp" alt="Mapa města Ana s trasami linek 6 a 7 a označenými zastávkami">
+<div id="stopMarkers" aria-label="Klikací zastávky na mapě"></div>
+</div>
+<div id="stopInfo" class="stop-info">Klikni na zastávku v mapě pro zobrazení obsluhujících linek.</div>
+<p class="map-caption">Modře je vyznačena linka 6, červeně linka 7. Poloha a názvy zastávek vycházejí z dodaného plánku.</p></section><section id="timetableView" class="view hidden"><div class="toolbar"><label>Linka <select id="lineSelect"><option value="6">6</option><option value="7">7</option></select></label><label>Den <select id="day2"><option value="workingDays">Pracovní den</option><option value="weekends">Víkend</option></select></label></div><div id="timetable"></div></section><section id="vehiclesView" class="view hidden"><p class="notice">Oběhy jsou automaticky sestavené z odjezdů. Vozidlo absolvuje celou trasu přes Rozvodnu a na druhé konečné čeká nejméně 5 minut.</p><div id="fleet"></div></section></main><footer>DPMA · DPMA_IRIS · simulace podle jízdního řádu, nikoli živá GPS data</footer><script src="script.js"></script></body></html>

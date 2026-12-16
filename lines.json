@@ -1,0 +1,46 @@
+{
+  "6": {
+    "name": "Linka 6",
+    "color": "#1769aa",
+    "origin": "Emplinův park",
+    "destination": "Lamovská",
+    "stops": [
+      "Emplinův park",
+      "Maříkova",
+      "U nádraží",
+      "Nové nádraží",
+      "Hlavní nádraží",
+      "Sovec",
+      "Rozvodna"
+    ],
+    "segmentMinutes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "7": {
+    "name": "Linka 7",
+    "color": "#e53935",
+    "origin": "Lamovská",
+    "destination": "Emplinův park",
+    "stops": [
+      "Lamovská",
+      "Kašparova",
+      "Laciná",
+      "Na mostě",
+      "Nové dvory",
+      "Rozvodna"
+    ],
+    "segmentMinutes": [
+      1,
+      1,
+      1,
+      2,
+      1
+    ]
+  }
+}

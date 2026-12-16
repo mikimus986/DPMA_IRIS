@@ -1,0 +1,4116 @@
+{
+  "workingDays": {
+    "vehicleCount": 7,
+    "blocks": [
+      {
+        "departure": "06:06",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "06:18",
+        "nextAvailable": "06:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "06:08",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "06:20",
+        "nextAvailable": "06:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "06:12",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "06:24",
+        "nextAvailable": "06:29",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "06:14",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "06:26",
+        "nextAvailable": "06:31",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "06:18",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "06:30",
+        "nextAvailable": "06:35",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "06:20",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "06:32",
+        "nextAvailable": "06:37",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "06:24",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "06:36",
+        "nextAvailable": "06:41",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "06:26",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "06:38",
+        "nextAvailable": "06:43",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "06:30",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "06:42",
+        "nextAvailable": "06:47",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "06:32",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "06:44",
+        "nextAvailable": "06:49",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "06:36",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "06:48",
+        "nextAvailable": "06:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "06:38",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "06:50",
+        "nextAvailable": "06:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "06:42",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "06:54",
+        "nextAvailable": "06:59",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "06:44",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "06:56",
+        "nextAvailable": "07:01",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "06:48",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "07:00",
+        "nextAvailable": "07:05",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "06:50",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "07:02",
+        "nextAvailable": "07:07",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "06:54",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "07:06",
+        "nextAvailable": "07:11",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "06:56",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "07:08",
+        "nextAvailable": "07:13",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "07:00",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "07:12",
+        "nextAvailable": "07:17",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "07:02",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "07:14",
+        "nextAvailable": "07:19",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "07:06",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "07:18",
+        "nextAvailable": "07:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "07:08",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "07:20",
+        "nextAvailable": "07:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "07:12",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "07:24",
+        "nextAvailable": "07:29",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "07:14",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "07:26",
+        "nextAvailable": "07:31",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "07:18",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "07:30",
+        "nextAvailable": "07:35",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "07:20",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "07:32",
+        "nextAvailable": "07:37",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "07:24",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "07:36",
+        "nextAvailable": "07:41",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "07:26",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "07:38",
+        "nextAvailable": "07:43",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "07:30",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "07:42",
+        "nextAvailable": "07:47",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "07:32",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "07:44",
+        "nextAvailable": "07:49",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "07:36",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "07:48",
+        "nextAvailable": "07:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "07:38",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "07:50",
+        "nextAvailable": "07:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "07:42",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "07:54",
+        "nextAvailable": "07:59",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "07:44",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "07:56",
+        "nextAvailable": "08:01",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "07:48",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "08:00",
+        "nextAvailable": "08:05",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "07:50",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "08:02",
+        "nextAvailable": "08:07",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "07:54",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "08:06",
+        "nextAvailable": "08:11",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "07:56",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "08:08",
+        "nextAvailable": "08:13",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "08:00",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "08:12",
+        "nextAvailable": "08:17",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "08:02",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "08:14",
+        "nextAvailable": "08:19",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "08:08",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "08:20",
+        "nextAvailable": "08:25",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "08:10",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "08:22",
+        "nextAvailable": "08:27",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "08:16",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "08:28",
+        "nextAvailable": "08:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "08:18",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "08:30",
+        "nextAvailable": "08:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "08:24",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "08:36",
+        "nextAvailable": "08:41",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "08:26",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "08:38",
+        "nextAvailable": "08:43",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "08:32",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "08:44",
+        "nextAvailable": "08:49",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "08:34",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "08:46",
+        "nextAvailable": "08:51",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "08:40",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "08:52",
+        "nextAvailable": "08:57",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "08:42",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "08:54",
+        "nextAvailable": "08:59",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "08:48",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "09:00",
+        "nextAvailable": "09:05",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "08:50",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "09:02",
+        "nextAvailable": "09:07",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "08:56",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "09:08",
+        "nextAvailable": "09:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "08:58",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "09:10",
+        "nextAvailable": "09:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "09:04",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "09:16",
+        "nextAvailable": "09:21",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "09:06",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "09:18",
+        "nextAvailable": "09:23",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "09:12",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "09:24",
+        "nextAvailable": "09:29",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "09:14",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "09:26",
+        "nextAvailable": "09:31",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "09:20",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "09:32",
+        "nextAvailable": "09:37",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "09:22",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "09:34",
+        "nextAvailable": "09:39",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "09:28",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "09:40",
+        "nextAvailable": "09:45",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "09:30",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "09:42",
+        "nextAvailable": "09:47",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "09:36",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "09:48",
+        "nextAvailable": "09:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "09:38",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "09:50",
+        "nextAvailable": "09:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "09:44",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "09:56",
+        "nextAvailable": "10:01",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "09:46",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "09:58",
+        "nextAvailable": "10:03",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "09:52",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "10:04",
+        "nextAvailable": "10:09",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "09:54",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "10:06",
+        "nextAvailable": "10:11",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "10:00",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "10:12",
+        "nextAvailable": "10:17",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "10:02",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "10:14",
+        "nextAvailable": "10:19",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "10:08",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "10:20",
+        "nextAvailable": "10:25",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "10:10",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "10:22",
+        "nextAvailable": "10:27",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "10:16",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "10:28",
+        "nextAvailable": "10:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "10:18",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "10:30",
+        "nextAvailable": "10:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "10:24",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "10:36",
+        "nextAvailable": "10:41",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "10:26",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "10:38",
+        "nextAvailable": "10:43",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "10:32",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "10:44",
+        "nextAvailable": "10:49",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "10:34",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "10:46",
+        "nextAvailable": "10:51",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "10:40",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "10:52",
+        "nextAvailable": "10:57",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "10:42",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "10:54",
+        "nextAvailable": "10:59",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "10:48",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "11:00",
+        "nextAvailable": "11:05",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "10:50",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "11:02",
+        "nextAvailable": "11:07",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "10:56",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "11:08",
+        "nextAvailable": "11:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "10:58",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "11:10",
+        "nextAvailable": "11:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "11:04",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "11:16",
+        "nextAvailable": "11:21",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "11:06",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "11:18",
+        "nextAvailable": "11:23",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "11:12",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "11:24",
+        "nextAvailable": "11:29",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "11:14",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "11:26",
+        "nextAvailable": "11:31",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "11:20",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "11:32",
+        "nextAvailable": "11:37",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "11:22",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "11:34",
+        "nextAvailable": "11:39",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "11:28",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "11:40",
+        "nextAvailable": "11:45",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "11:30",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "11:42",
+        "nextAvailable": "11:47",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "11:36",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "11:48",
+        "nextAvailable": "11:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "11:38",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "11:50",
+        "nextAvailable": "11:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "11:44",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "11:56",
+        "nextAvailable": "12:01",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "11:46",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "11:58",
+        "nextAvailable": "12:03",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "11:52",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "12:04",
+        "nextAvailable": "12:09",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "11:54",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "12:06",
+        "nextAvailable": "12:11",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "12:00",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "12:12",
+        "nextAvailable": "12:17",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "12:02",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "12:14",
+        "nextAvailable": "12:19",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "12:08",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "12:20",
+        "nextAvailable": "12:25",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "12:10",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "12:22",
+        "nextAvailable": "12:27",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "12:16",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "12:28",
+        "nextAvailable": "12:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "12:18",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "12:30",
+        "nextAvailable": "12:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "12:24",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "12:36",
+        "nextAvailable": "12:41",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "12:26",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "12:38",
+        "nextAvailable": "12:43",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "12:32",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "12:44",
+        "nextAvailable": "12:49",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "12:34",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "12:46",
+        "nextAvailable": "12:51",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "12:40",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "12:52",
+        "nextAvailable": "12:57",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "12:42",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "12:54",
+        "nextAvailable": "12:59",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "12:48",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "13:00",
+        "nextAvailable": "13:05",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "12:50",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "13:02",
+        "nextAvailable": "13:07",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "12:56",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "13:08",
+        "nextAvailable": "13:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "12:58",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "13:10",
+        "nextAvailable": "13:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "13:04",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "13:16",
+        "nextAvailable": "13:21",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "13:06",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "13:18",
+        "nextAvailable": "13:23",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "13:10",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "13:22",
+        "nextAvailable": "13:27",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "13:12",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "13:24",
+        "nextAvailable": "13:29",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "13:16",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "13:28",
+        "nextAvailable": "13:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "13:18",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "13:30",
+        "nextAvailable": "13:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "13:22",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "13:34",
+        "nextAvailable": "13:39",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "13:24",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "13:36",
+        "nextAvailable": "13:41",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "13:28",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "13:40",
+        "nextAvailable": "13:45",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "13:30",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "13:42",
+        "nextAvailable": "13:47",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "13:34",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "13:46",
+        "nextAvailable": "13:51",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "13:36",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "13:48",
+        "nextAvailable": "13:53",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "13:40",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "13:52",
+        "nextAvailable": "13:57",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "13:42",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "13:54",
+        "nextAvailable": "13:59",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "13:46",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "13:58",
+        "nextAvailable": "14:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "13:48",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "14:00",
+        "nextAvailable": "14:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "13:52",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "14:04",
+        "nextAvailable": "14:09",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "13:54",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "14:06",
+        "nextAvailable": "14:11",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "13:58",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "14:10",
+        "nextAvailable": "14:15",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "14:00",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "14:12",
+        "nextAvailable": "14:17",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "14:04",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "14:16",
+        "nextAvailable": "14:21",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "14:06",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "14:18",
+        "nextAvailable": "14:23",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "14:10",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "14:22",
+        "nextAvailable": "14:27",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "14:12",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "14:24",
+        "nextAvailable": "14:29",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "14:16",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "14:28",
+        "nextAvailable": "14:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "14:18",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "14:30",
+        "nextAvailable": "14:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "14:22",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "14:34",
+        "nextAvailable": "14:39",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "14:24",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "14:36",
+        "nextAvailable": "14:41",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "14:28",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "14:40",
+        "nextAvailable": "14:45",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "14:30",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "14:42",
+        "nextAvailable": "14:47",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "14:34",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "14:46",
+        "nextAvailable": "14:51",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "14:36",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "14:48",
+        "nextAvailable": "14:53",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "14:40",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "14:52",
+        "nextAvailable": "14:57",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "14:42",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "14:54",
+        "nextAvailable": "14:59",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "14:46",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "14:58",
+        "nextAvailable": "15:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "14:48",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "15:00",
+        "nextAvailable": "15:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "14:52",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "15:04",
+        "nextAvailable": "15:09",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "14:54",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "15:06",
+        "nextAvailable": "15:11",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "14:58",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "15:10",
+        "nextAvailable": "15:15",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "15:00",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "15:12",
+        "nextAvailable": "15:17",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "15:04",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "15:16",
+        "nextAvailable": "15:21",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "15:06",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "15:18",
+        "nextAvailable": "15:23",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "15:10",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "15:22",
+        "nextAvailable": "15:27",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "15:12",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "15:24",
+        "nextAvailable": "15:29",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "15:16",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "15:28",
+        "nextAvailable": "15:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "15:18",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "15:30",
+        "nextAvailable": "15:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "15:22",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "15:34",
+        "nextAvailable": "15:39",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "15:24",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "15:36",
+        "nextAvailable": "15:41",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "15:28",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "15:40",
+        "nextAvailable": "15:45",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "15:30",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "15:42",
+        "nextAvailable": "15:47",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "15:34",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "15:46",
+        "nextAvailable": "15:51",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "15:36",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "15:48",
+        "nextAvailable": "15:53",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "15:40",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "15:52",
+        "nextAvailable": "15:57",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "15:42",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "15:54",
+        "nextAvailable": "15:59",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "15:46",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "15:58",
+        "nextAvailable": "16:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "15:48",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "16:00",
+        "nextAvailable": "16:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "15:52",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "16:04",
+        "nextAvailable": "16:09",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "15:54",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "16:06",
+        "nextAvailable": "16:11",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "15:58",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "16:10",
+        "nextAvailable": "16:15",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "16:00",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "16:12",
+        "nextAvailable": "16:17",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "16:04",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "16:16",
+        "nextAvailable": "16:21",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "16:06",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "16:18",
+        "nextAvailable": "16:23",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "16:10",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "16:22",
+        "nextAvailable": "16:27",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "16:12",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "16:24",
+        "nextAvailable": "16:29",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "16:16",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "16:28",
+        "nextAvailable": "16:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "16:18",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "16:30",
+        "nextAvailable": "16:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "16:22",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "16:34",
+        "nextAvailable": "16:39",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "16:24",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "16:36",
+        "nextAvailable": "16:41",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "16:28",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "16:40",
+        "nextAvailable": "16:45",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "16:30",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "16:42",
+        "nextAvailable": "16:47",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "16:34",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "16:46",
+        "nextAvailable": "16:51",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "16:36",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "16:48",
+        "nextAvailable": "16:53",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "16:40",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "16:52",
+        "nextAvailable": "16:57",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "16:42",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "16:54",
+        "nextAvailable": "16:59",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "16:46",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "16:58",
+        "nextAvailable": "17:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "16:48",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "17:00",
+        "nextAvailable": "17:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "16:52",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "17:04",
+        "nextAvailable": "17:09",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "16:54",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "17:06",
+        "nextAvailable": "17:11",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "16:58",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "17:10",
+        "nextAvailable": "17:15",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "17:00",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "17:12",
+        "nextAvailable": "17:17",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "17:04",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "17:16",
+        "nextAvailable": "17:21",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "17:08",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "17:20",
+        "nextAvailable": "17:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "17:12",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "17:24",
+        "nextAvailable": "17:29",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "17:16",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "17:28",
+        "nextAvailable": "17:33",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "17:20",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "17:32",
+        "nextAvailable": "17:37",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "17:24",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "17:36",
+        "nextAvailable": "17:41",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "17:28",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "17:40",
+        "nextAvailable": "17:45",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "17:32",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "17:44",
+        "nextAvailable": "17:49",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "17:36",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "17:48",
+        "nextAvailable": "17:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "17:40",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "17:52",
+        "nextAvailable": "17:57",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "17:44",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "17:56",
+        "nextAvailable": "18:01",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "17:48",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "18:00",
+        "nextAvailable": "18:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "17:52",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "18:04",
+        "nextAvailable": "18:09",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "17:56",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "18:08",
+        "nextAvailable": "18:13",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "18:00",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "18:12",
+        "nextAvailable": "18:17",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "18:04",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "18:16",
+        "nextAvailable": "18:21",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "18:08",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "18:20",
+        "nextAvailable": "18:25",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "18:12",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "18:24",
+        "nextAvailable": "18:29",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "18:16",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "18:28",
+        "nextAvailable": "18:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "18:20",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "18:32",
+        "nextAvailable": "18:37",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "18:24",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "18:36",
+        "nextAvailable": "18:41",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "18:28",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "18:40",
+        "nextAvailable": "18:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "18:32",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "18:44",
+        "nextAvailable": "18:49",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "18:36",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "18:48",
+        "nextAvailable": "18:53",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "18:40",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "18:52",
+        "nextAvailable": "18:57",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "18:44",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "18:56",
+        "nextAvailable": "19:01",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "18:48",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "19:00",
+        "nextAvailable": "19:05",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "18:52",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "19:04",
+        "nextAvailable": "19:09",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "18:56",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "19:08",
+        "nextAvailable": "19:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "19:00",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "19:12",
+        "nextAvailable": "19:17",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "19:04",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "19:16",
+        "nextAvailable": "19:21",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "19:08",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "19:20",
+        "nextAvailable": "19:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "19:12",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "19:24",
+        "nextAvailable": "19:29",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "19:16",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "19:28",
+        "nextAvailable": "19:33",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "19:20",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "19:32",
+        "nextAvailable": "19:37",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "19:24",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "19:36",
+        "nextAvailable": "19:41",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "19:28",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "19:40",
+        "nextAvailable": "19:45",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "19:32",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "19:44",
+        "nextAvailable": "19:49",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "19:36",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "19:48",
+        "nextAvailable": "19:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "19:40",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "19:52",
+        "nextAvailable": "19:57",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "19:44",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "19:56",
+        "nextAvailable": "20:01",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "19:48",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "20:00",
+        "nextAvailable": "20:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "19:52",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "20:04",
+        "nextAvailable": "20:09",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "19:56",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "20:08",
+        "nextAvailable": "20:13",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "20:00",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "20:12",
+        "nextAvailable": "20:17",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "20:04",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "20:16",
+        "nextAvailable": "20:21",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "20:08",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "20:20",
+        "nextAvailable": "20:25",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "20:12",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "20:24",
+        "nextAvailable": "20:29",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "20:16",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "20:28",
+        "nextAvailable": "20:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "20:20",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "20:32",
+        "nextAvailable": "20:37",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "20:24",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "20:36",
+        "nextAvailable": "20:41",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "20:28",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "20:40",
+        "nextAvailable": "20:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "20:32",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "20:44",
+        "nextAvailable": "20:49",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "20:36",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "20:48",
+        "nextAvailable": "20:53",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "20:40",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "20:52",
+        "nextAvailable": "20:57",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "20:44",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "20:56",
+        "nextAvailable": "21:01",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "20:48",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "21:00",
+        "nextAvailable": "21:05",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "20:52",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "21:04",
+        "nextAvailable": "21:09",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "20:56",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "21:08",
+        "nextAvailable": "21:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "21:00",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "21:12",
+        "nextAvailable": "21:17",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "21:04",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "21:16",
+        "nextAvailable": "21:21",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "21:08",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "21:20",
+        "nextAvailable": "21:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "21:12",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "21:24",
+        "nextAvailable": "21:29",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "21:16",
+        "line": "6",
+        "vehicle": "DPMA 06",
+        "arrival": "21:28",
+        "nextAvailable": "21:33",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "21:20",
+        "line": "7",
+        "vehicle": "DPMA 07",
+        "arrival": "21:32",
+        "nextAvailable": "21:37",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "21:24",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "21:36",
+        "nextAvailable": "21:41",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "21:28",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "21:40",
+        "nextAvailable": "21:45",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "21:32",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "21:44",
+        "nextAvailable": "21:49",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "21:36",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "21:48",
+        "nextAvailable": "21:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "21:40",
+        "line": "6",
+        "vehicle": "DPMA 05",
+        "arrival": "21:52",
+        "nextAvailable": "21:57",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "21:44",
+        "line": "7",
+        "vehicle": "DPMA 06",
+        "arrival": "21:56",
+        "nextAvailable": "22:01",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "21:48",
+        "line": "6",
+        "vehicle": "DPMA 07",
+        "arrival": "22:00",
+        "nextAvailable": "22:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      }
+    ]
+  },
+  "weekends": {
+    "vehicleCount": 5,
+    "blocks": [
+      {
+        "departure": "06:06",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "06:18",
+        "nextAvailable": "06:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "06:08",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "06:20",
+        "nextAvailable": "06:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "06:16",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "06:28",
+        "nextAvailable": "06:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "06:18",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "06:30",
+        "nextAvailable": "06:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "06:26",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "06:38",
+        "nextAvailable": "06:43",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "06:28",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "06:40",
+        "nextAvailable": "06:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "06:36",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "06:48",
+        "nextAvailable": "06:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "06:38",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "06:50",
+        "nextAvailable": "06:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "06:46",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "06:58",
+        "nextAvailable": "07:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "06:48",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "07:00",
+        "nextAvailable": "07:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "06:56",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "07:08",
+        "nextAvailable": "07:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "06:58",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "07:10",
+        "nextAvailable": "07:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "07:06",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "07:18",
+        "nextAvailable": "07:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "07:08",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "07:20",
+        "nextAvailable": "07:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "07:16",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "07:28",
+        "nextAvailable": "07:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "07:18",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "07:30",
+        "nextAvailable": "07:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "07:26",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "07:38",
+        "nextAvailable": "07:43",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "07:28",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "07:40",
+        "nextAvailable": "07:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "07:36",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "07:48",
+        "nextAvailable": "07:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "07:38",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "07:50",
+        "nextAvailable": "07:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "07:46",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "07:58",
+        "nextAvailable": "08:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "07:48",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "08:00",
+        "nextAvailable": "08:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "07:56",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "08:08",
+        "nextAvailable": "08:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "07:58",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "08:10",
+        "nextAvailable": "08:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "08:06",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "08:18",
+        "nextAvailable": "08:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "08:08",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "08:20",
+        "nextAvailable": "08:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "08:16",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "08:28",
+        "nextAvailable": "08:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "08:18",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "08:30",
+        "nextAvailable": "08:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "08:26",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "08:38",
+        "nextAvailable": "08:43",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "08:28",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "08:40",
+        "nextAvailable": "08:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "08:36",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "08:48",
+        "nextAvailable": "08:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "08:38",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "08:50",
+        "nextAvailable": "08:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "08:46",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "08:58",
+        "nextAvailable": "09:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "08:48",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "09:00",
+        "nextAvailable": "09:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "08:56",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "09:08",
+        "nextAvailable": "09:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "08:58",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "09:10",
+        "nextAvailable": "09:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "09:06",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "09:18",
+        "nextAvailable": "09:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "09:08",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "09:20",
+        "nextAvailable": "09:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "09:16",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "09:28",
+        "nextAvailable": "09:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "09:18",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "09:30",
+        "nextAvailable": "09:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "09:26",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "09:38",
+        "nextAvailable": "09:43",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "09:28",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "09:40",
+        "nextAvailable": "09:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "09:36",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "09:48",
+        "nextAvailable": "09:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "09:38",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "09:50",
+        "nextAvailable": "09:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "09:46",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "09:58",
+        "nextAvailable": "10:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "09:48",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "10:00",
+        "nextAvailable": "10:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "09:56",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "10:08",
+        "nextAvailable": "10:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "09:58",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "10:10",
+        "nextAvailable": "10:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "10:06",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "10:18",
+        "nextAvailable": "10:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "10:08",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "10:20",
+        "nextAvailable": "10:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "10:16",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "10:28",
+        "nextAvailable": "10:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "10:18",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "10:30",
+        "nextAvailable": "10:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "10:26",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "10:38",
+        "nextAvailable": "10:43",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "10:28",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "10:40",
+        "nextAvailable": "10:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "10:36",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "10:48",
+        "nextAvailable": "10:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "10:38",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "10:50",
+        "nextAvailable": "10:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "10:46",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "10:58",
+        "nextAvailable": "11:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "10:48",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "11:00",
+        "nextAvailable": "11:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "10:56",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "11:08",
+        "nextAvailable": "11:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "10:58",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "11:10",
+        "nextAvailable": "11:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "11:06",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "11:18",
+        "nextAvailable": "11:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "11:08",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "11:20",
+        "nextAvailable": "11:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "11:16",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "11:28",
+        "nextAvailable": "11:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "11:18",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "11:30",
+        "nextAvailable": "11:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "11:26",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "11:38",
+        "nextAvailable": "11:43",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "11:28",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "11:40",
+        "nextAvailable": "11:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "11:36",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "11:48",
+        "nextAvailable": "11:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "11:38",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "11:50",
+        "nextAvailable": "11:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "11:46",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "11:58",
+        "nextAvailable": "12:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "11:48",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "12:00",
+        "nextAvailable": "12:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "11:56",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "12:08",
+        "nextAvailable": "12:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "11:58",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "12:10",
+        "nextAvailable": "12:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "12:06",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "12:18",
+        "nextAvailable": "12:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "12:08",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "12:20",
+        "nextAvailable": "12:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "12:16",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "12:28",
+        "nextAvailable": "12:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "12:18",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "12:30",
+        "nextAvailable": "12:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "12:26",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "12:38",
+        "nextAvailable": "12:43",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "12:28",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "12:40",
+        "nextAvailable": "12:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "12:36",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "12:48",
+        "nextAvailable": "12:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "12:38",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "12:50",
+        "nextAvailable": "12:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "12:46",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "12:58",
+        "nextAvailable": "13:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "12:48",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "13:00",
+        "nextAvailable": "13:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "12:56",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "13:08",
+        "nextAvailable": "13:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "12:58",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "13:10",
+        "nextAvailable": "13:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "13:06",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "13:18",
+        "nextAvailable": "13:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "13:08",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "13:20",
+        "nextAvailable": "13:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "13:16",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "13:28",
+        "nextAvailable": "13:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "13:18",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "13:30",
+        "nextAvailable": "13:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "13:26",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "13:38",
+        "nextAvailable": "13:43",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "13:28",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "13:40",
+        "nextAvailable": "13:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "13:36",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "13:48",
+        "nextAvailable": "13:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "13:38",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "13:50",
+        "nextAvailable": "13:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "13:46",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "13:58",
+        "nextAvailable": "14:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "13:48",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "14:00",
+        "nextAvailable": "14:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "13:56",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "14:08",
+        "nextAvailable": "14:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "13:58",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "14:10",
+        "nextAvailable": "14:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "14:06",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "14:18",
+        "nextAvailable": "14:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "14:08",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "14:20",
+        "nextAvailable": "14:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "14:16",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "14:28",
+        "nextAvailable": "14:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "14:18",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "14:30",
+        "nextAvailable": "14:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "14:26",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "14:38",
+        "nextAvailable": "14:43",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "14:28",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "14:40",
+        "nextAvailable": "14:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "14:36",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "14:48",
+        "nextAvailable": "14:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "14:38",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "14:50",
+        "nextAvailable": "14:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "14:46",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "14:58",
+        "nextAvailable": "15:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "14:48",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "15:00",
+        "nextAvailable": "15:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "14:56",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "15:08",
+        "nextAvailable": "15:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "14:58",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "15:10",
+        "nextAvailable": "15:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "15:06",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "15:18",
+        "nextAvailable": "15:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "15:08",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "15:20",
+        "nextAvailable": "15:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "15:16",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "15:28",
+        "nextAvailable": "15:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "15:18",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "15:30",
+        "nextAvailable": "15:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "15:26",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "15:38",
+        "nextAvailable": "15:43",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "15:28",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "15:40",
+        "nextAvailable": "15:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "15:36",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "15:48",
+        "nextAvailable": "15:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "15:38",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "15:50",
+        "nextAvailable": "15:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "15:46",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "15:58",
+        "nextAvailable": "16:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "15:48",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "16:00",
+        "nextAvailable": "16:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "15:56",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "16:08",
+        "nextAvailable": "16:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "15:58",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "16:10",
+        "nextAvailable": "16:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "16:06",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "16:18",
+        "nextAvailable": "16:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "16:08",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "16:20",
+        "nextAvailable": "16:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "16:16",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "16:28",
+        "nextAvailable": "16:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "16:18",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "16:30",
+        "nextAvailable": "16:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "16:26",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "16:38",
+        "nextAvailable": "16:43",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "16:28",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "16:40",
+        "nextAvailable": "16:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "16:36",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "16:48",
+        "nextAvailable": "16:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "16:38",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "16:50",
+        "nextAvailable": "16:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "16:46",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "16:58",
+        "nextAvailable": "17:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "16:48",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "17:00",
+        "nextAvailable": "17:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "16:56",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "17:08",
+        "nextAvailable": "17:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "16:58",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "17:10",
+        "nextAvailable": "17:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "17:06",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "17:18",
+        "nextAvailable": "17:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "17:08",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "17:20",
+        "nextAvailable": "17:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "17:16",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "17:28",
+        "nextAvailable": "17:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "17:18",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "17:30",
+        "nextAvailable": "17:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "17:26",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "17:38",
+        "nextAvailable": "17:43",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "17:28",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "17:40",
+        "nextAvailable": "17:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "17:36",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "17:48",
+        "nextAvailable": "17:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "17:38",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "17:50",
+        "nextAvailable": "17:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "17:46",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "17:58",
+        "nextAvailable": "18:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "17:48",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "18:00",
+        "nextAvailable": "18:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "17:56",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "18:08",
+        "nextAvailable": "18:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "17:58",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "18:10",
+        "nextAvailable": "18:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "18:06",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "18:18",
+        "nextAvailable": "18:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "18:08",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "18:20",
+        "nextAvailable": "18:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "18:16",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "18:28",
+        "nextAvailable": "18:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "18:18",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "18:30",
+        "nextAvailable": "18:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "18:26",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "18:38",
+        "nextAvailable": "18:43",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "18:28",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "18:40",
+        "nextAvailable": "18:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "18:36",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "18:48",
+        "nextAvailable": "18:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "18:38",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "18:50",
+        "nextAvailable": "18:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "18:46",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "18:58",
+        "nextAvailable": "19:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "18:48",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "19:00",
+        "nextAvailable": "19:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "18:56",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "19:08",
+        "nextAvailable": "19:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "18:58",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "19:10",
+        "nextAvailable": "19:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "19:06",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "19:18",
+        "nextAvailable": "19:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "19:08",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "19:20",
+        "nextAvailable": "19:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "19:16",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "19:28",
+        "nextAvailable": "19:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "19:18",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "19:30",
+        "nextAvailable": "19:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "19:26",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "19:38",
+        "nextAvailable": "19:43",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "19:28",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "19:40",
+        "nextAvailable": "19:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "19:36",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "19:48",
+        "nextAvailable": "19:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "19:38",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "19:50",
+        "nextAvailable": "19:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "19:46",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "19:58",
+        "nextAvailable": "20:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "19:48",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "20:00",
+        "nextAvailable": "20:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "19:56",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "20:08",
+        "nextAvailable": "20:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "19:58",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "20:10",
+        "nextAvailable": "20:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "20:06",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "20:18",
+        "nextAvailable": "20:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "20:08",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "20:20",
+        "nextAvailable": "20:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "20:16",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "20:28",
+        "nextAvailable": "20:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "20:18",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "20:30",
+        "nextAvailable": "20:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "20:26",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "20:38",
+        "nextAvailable": "20:43",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "20:28",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "20:40",
+        "nextAvailable": "20:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "20:36",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "20:48",
+        "nextAvailable": "20:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "20:38",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "20:50",
+        "nextAvailable": "20:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "20:46",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "20:58",
+        "nextAvailable": "21:03",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "20:48",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "21:00",
+        "nextAvailable": "21:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "20:56",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "21:08",
+        "nextAvailable": "21:13",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "20:58",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "21:10",
+        "nextAvailable": "21:15",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "21:06",
+        "line": "7",
+        "vehicle": "DPMA 02",
+        "arrival": "21:18",
+        "nextAvailable": "21:23",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "21:08",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "21:20",
+        "nextAvailable": "21:25",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "21:16",
+        "line": "7",
+        "vehicle": "DPMA 04",
+        "arrival": "21:28",
+        "nextAvailable": "21:33",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "21:18",
+        "line": "6",
+        "vehicle": "DPMA 03",
+        "arrival": "21:30",
+        "nextAvailable": "21:35",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "21:26",
+        "line": "7",
+        "vehicle": "DPMA 01",
+        "arrival": "21:38",
+        "nextAvailable": "21:43",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "21:28",
+        "line": "6",
+        "vehicle": "DPMA 02",
+        "arrival": "21:40",
+        "nextAvailable": "21:45",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "21:36",
+        "line": "7",
+        "vehicle": "DPMA 03",
+        "arrival": "21:48",
+        "nextAvailable": "21:53",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "21:38",
+        "line": "6",
+        "vehicle": "DPMA 04",
+        "arrival": "21:50",
+        "nextAvailable": "21:55",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      },
+      {
+        "departure": "21:44",
+        "line": "7",
+        "vehicle": "DPMA 05",
+        "arrival": "21:56",
+        "nextAvailable": "22:01",
+        "origin": "Lamovská",
+        "destination": "Emplinův park"
+      },
+      {
+        "departure": "21:48",
+        "line": "6",
+        "vehicle": "DPMA 01",
+        "arrival": "22:00",
+        "nextAvailable": "22:05",
+        "origin": "Emplinův park",
+        "destination": "Lamovská"
+      }
+    ]
+  }
+}

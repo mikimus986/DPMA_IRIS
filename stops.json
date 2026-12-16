@@ -1,0 +1,123 @@
+{
+  "Emplinův park": {
+    "name": "Emplinův park",
+    "lines": [
+      "6"
+    ],
+    "position": {
+      "x": 21.484,
+      "y": 39.598
+    }
+  },
+  "Maříkova": {
+    "name": "Maříkova",
+    "lines": [
+      "6"
+    ],
+    "position": {
+      "x": 25.195,
+      "y": 50.281
+    }
+  },
+  "U nádraží": {
+    "name": "U nádraží",
+    "lines": [
+      "6"
+    ],
+    "position": {
+      "x": 34.863,
+      "y": 60.241
+    }
+  },
+  "Nové nádraží": {
+    "name": "Nové nádraží",
+    "lines": [
+      "6"
+    ],
+    "position": {
+      "x": 39.844,
+      "y": 62.41
+    }
+  },
+  "Hlavní nádraží": {
+    "name": "Hlavní nádraží",
+    "lines": [
+      "6"
+    ],
+    "position": {
+      "x": 50.146,
+      "y": 63.052
+    }
+  },
+  "Sovec": {
+    "name": "Sovec",
+    "lines": [
+      "6"
+    ],
+    "position": {
+      "x": 50.146,
+      "y": 67.39
+    }
+  },
+  "Rozvodna": {
+    "name": "Rozvodna",
+    "lines": [
+      "6",
+      "7"
+    ],
+    "position": {
+      "x": 59.912,
+      "y": 70.602
+    }
+  },
+  "Lamovská": {
+    "name": "Lamovská",
+    "lines": [
+      "7"
+    ],
+    "position": {
+      "x": 54.248,
+      "y": 25.783
+    }
+  },
+  "Kašparova": {
+    "name": "Kašparova",
+    "lines": [
+      "7"
+    ],
+    "position": {
+      "x": 54.248,
+      "y": 33.655
+    }
+  },
+  "Laciná": {
+    "name": "Laciná",
+    "lines": [
+      "7"
+    ],
+    "position": {
+      "x": 54.59,
+      "y": 40.884
+    }
+  },
+  "Na mostě": {
+    "name": "Na mostě",
+    "lines": [
+      "7"
+    ],
+    "position": {
+      "x": 54.59,
+      "y": 47.711
+    }
+  },
+  "Nové dvory": {
+    "name": "Nové dvory",
+    "lines": [
+      "7"
+    ],
+    "position": {
+      "x": 59.57,
+      "y": 61.687
+    }
+  }
+}
