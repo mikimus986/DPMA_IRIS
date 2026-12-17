@@ -1,6 +1,67 @@
-<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DPMA_IRIS</title><link rel="stylesheet" href="style.css"></head><body><header><div><h1>DPMA_IRIS</h1><p>Městská doprava Ana · zkušební provoz</p></div><div id="clock">--:--:--</div></header><main><nav><button data-view="map" class="active">Mapa</button><button data-view="timetable">Jízdní řád</button><button data-view="vehicles">Vozidla</button></nav><section id="mapView" class="view"><div class="toolbar"><label>Den provozu <select id="day"><option value="workingDays">Pracovní den</option><option value="weekends">Víkend</option></select></label><label>Simulační čas <input id="simTime" type="time" value="06:00"></label><button id="nowBtn">Aktuální čas</button></div><div class="mapwrap" id="mapCanvas">
-<img src="assets/map.webp" alt="Mapa města Ana s trasami linek 6 a 7 a označenými zastávkami">
-<div id="stopMarkers" aria-label="Klikací zastávky na mapě"></div>
-</div>
-<div id="stopInfo" class="stop-info">Klikni na zastávku v mapě pro zobrazení obsluhujících linek.</div>
-<p class="map-caption">Modře je vyznačena linka 6, červeně linka 7. Poloha a názvy zastávek vycházejí z dodaného plánku.</p></section><section id="timetableView" class="view hidden"><div class="toolbar"><label>Linka <select id="lineSelect"><option value="6">6</option><option value="7">7</option></select></label><label>Den <select id="day2"><option value="workingDays">Pracovní den</option><option value="weekends">Víkend</option></select></label></div><div id="timetable"></div></section><section id="vehiclesView" class="view hidden"><p class="notice">Oběhy jsou automaticky sestavené z odjezdů. Vozidlo absolvuje celou trasu přes Rozvodnu a na druhé konečné čeká nejméně 5 minut.</p><div id="fleet"></div></section></main><footer>DPMA · DPMA_IRIS · simulace podle jízdního řádu, nikoli živá GPS data</footer><script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101722">
+  <title>DPMA_IRIS – Odjezdy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="DPMA IRIS – úvod">
+      <span class="brand-mark">I</span>
+      <span><strong>DPMA_IRIS</strong><small>INFORMAČNÍ SYSTÉM DOPRAVY ANA</small></span>
+    </a>
+    <div class="top-status"><a href="admin.html" style="color:inherit;text-decoration:none;margin-right:16px">ADMINISTRACE ↗</a><span class="live-dot"></span> JÍZDNÍ ŘÁDY</div>
+  </header>
+
+  <main class="shell">
+    <section class="intro">
+      <div>
+        <p class="eyebrow">VEŘEJNÁ DOPRAVA · ANA</p>
+        <h1>Odjezdy ze zastávky</h1>
+        <p class="subheading">Vyber zastávku a zobraz si nejbližší spoje včetně jejich jízdního řádu a vozidla.</p>
+      </div>
+      <div class="clock-card"><span>AKTUÁLNÍ ČAS</span><strong id="clock">--:--:--</strong><small id="today-label">Načítání data…</small></div>
+    </section>
+
+    <section class="search-panel">
+      <label for="stop-select">Vybraná zastávka</label>
+      <div class="search-row">
+        <div class="select-wrap"><span class="pin">⌖</span><select id="stop-select"></select></div>
+        <button id="refresh-btn" class="secondary-btn" type="button">Obnovit</button>
+      </div>
+      <div class="filters">
+        <label class="date-field">Datum <input type="date" id="date-select"></label>
+        <label class="check-field"><input type="checkbox" id="show-all"> Zobrazit i odjeté spoje</label>
+      </div>
+    </section>
+
+    <section class="departures-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">AKTUÁLNÍ ZASTÁVKA</p><h2 id="selected-stop-name">—</h2></div>
+        <span class="result-count" id="result-count">0 spojů</span>
+      </div>
+      <div id="departures" class="departures-list"></div>
+      <p class="data-note" id="data-note"></p>
+    </section>
+
+    <section class="info-strip">
+      <div class="info-icon">i</div>
+      <p>Časy a spoje v této ukázkové verzi jsou demonstrační. Skutečné jízdní řády, provozní kalendáře a vozidla se doplní do samostatných dat projektu.</p>
+    </section>
+  </main>
+
+  <dialog id="trip-dialog" class="trip-dialog">
+    <div class="dialog-head">
+      <div><p class="eyebrow">DETAIL SPOJE</p><h2 id="dialog-title">Linka —</h2></div>
+      <button id="close-dialog" class="close-btn" aria-label="Zavřít">×</button>
+    </div>
+    <div id="trip-detail"></div>
+  </dialog>
+  <footer><span>DPMA_IRIS</span><span>Samostatný informační systém DPMA</span></footer>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

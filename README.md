@@ -1,19 +1,24 @@
-# DPMA_IRIS – opravený balíček
+# DPMA_IRIS
 
-## Důležité: jak nahrát na GitHub Pages
-1. Rozbal ZIP.
-2. Otevři repozitář `DPMA_IRIS` na GitHubu.
-3. Nahraj **obsah složky** z rozbaleného ZIP přímo do kořenové složky repozitáře.
-4. Zachovej složky `assets/` a `data/` včetně všech souborů.
-5. Pokud GitHub nabídne nahrazení existujících souborů, potvrď ho.
-6. Počkej na dokončení GitHub Pages a stránku obnov.
+Samostatná webová aplikace pro zobrazování odjezdů DPMA. Funguje jako statický web – lze ji publikovat například přes GitHub Pages.
 
-V kořeni repozitáře musí být `index.html`, `style.css`, `script.js` a vedle nich složky `assets/` a `data/`. Nenahrávej pouze samotný `index.html` – bez JSON souborů se zobrazí chyba `Unexpected token '<'` a bez mapového obrázku rozbitý obrázek.
+## Spuštění
+Otevři `index.html` v prohlížeči. Pro vývoj je vhodné použít lokální server (např. VS Code Live Server).
 
-## Obsah
-- `assets/map.webp` – spojená mapa s trasami 6 a 7 a názvy zastávek.
-- `assets/routes-reference.webp` a `assets/stops-reference.webp` – původní mapové podklady.
-- `data/lines.json`, `stops.json`, `timetables.json`, `vehicle_blocks.json` – datové soubory.
-- `index.html`, `style.css`, `script.js` – webová aplikace.
+## Jak fungují data
+Veškerá demonstrační data jsou v `data.js`:
+- `stops` – seznam zastávek,
+- `vehicles` – typy vozidel,
+- `lines` – linky a jejich směry,
+- `directions[].stops` – pořadí zastávek a minutové jízdní doby od začátku směru,
+- `directions[].calendars` – intervaly pro pracovní dny, soboty a neděle.
 
-Všechny JSON soubory byly před zabalením ověřeny jako syntakticky platné.
+## Automatické generování
+Každé časové období má `from`, `to` a `interval`. Aplikace z něj vygeneruje jednotlivé odjezdy. Odjezd v mezilehlé zastávce se vypočítá přičtením jízdní doby od začátku směru.
+
+## Důležité
+Data linek 22 a 74 jsou pouze demonstrační příklad. Nejde o potvrzené skutečné jízdní řády. V této první verzi se svátky řadí podle nedělního kalendáře; samostatný kalendář svátků a administrace budou další rozšíření.
+
+
+## Administrace
+Otevři `admin.html`. Můžeš přidávat a mazat zastávky, typy vozidel a linky, přidávat směry včetně tras a intervalů pro pracovní dny/soboty/neděle. Změny se ukládají do localStorage prohlížeče a veřejná stránka je načítá. Pomocí tlačítek lze data exportovat/importovat jako JSON.
